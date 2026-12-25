@@ -1,0 +1,25 @@
+services:
+  vhs:
+    image: dgcosenza/vhs:latest
+    container_name: vhs-server
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=128m
+    volumes:
+      - ./data:/vhs
+    ports:
+      - "127.0.0.1:1976:1976"
+    environment:
+      TZ: UTC
+      VHS_PORT: "1976"
+      VHS_HOST: "0.0.0.0"
+      VHS_GID: "1976"
+      VHS_UID: "1976"
+      VHS_KEY_PATH: "/vhs/vhs"
+      VHS_AUTHORIZED_KEYS_PATH: ""
+    command: ["serve"]
