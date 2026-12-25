@@ -42,7 +42,7 @@ docker run --rm \
     fc-list : family | grep -qi "DejaVu"
 
     cat > /tmp/smoke.tape <<EOF
-Output /tmp/smoke.gif
+Output "/tmp/smoke.gif"
 Set Shell bash
 Set Width 600
 Set Height 240
@@ -51,6 +51,7 @@ Enter
 Sleep 500ms
 EOF
 
+    vhs validate /tmp/smoke.tape
     vhs /tmp/smoke.tape
     test -s /tmp/smoke.gif
     HEADER="$(head -c 6 /tmp/smoke.gif)"
