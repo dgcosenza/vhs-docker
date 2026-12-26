@@ -46,7 +46,10 @@ RUN set -eux; \
     rm -f /tmp/go.tar.gz; \
     export PATH="/usr/local/go/bin:${PATH}"; \
     git clone --depth 1 --branch "v${VHS_VERSION}" https://github.com/charmbracelet/vhs.git /src; \
-    GOTOOLCHAIN=local go get golang.org/x/net@latest golang.org/x/crypto@latest golang.org/x/sys@latest; \
+    GOTOOLCHAIN=local go get \
+        golang.org/x/net@v0.65.0 \
+        golang.org/x/crypto@v0.62.0 \
+        golang.org/x/sys@v0.51.0; \
     GOTOOLCHAIN=local go mod tidy; \
     GOTOOLCHAIN=local CGO_ENABLED=0 GOOS="${TARGETOS}" GOARCH="${TARGETARCH}" \
         go build -trimpath \
