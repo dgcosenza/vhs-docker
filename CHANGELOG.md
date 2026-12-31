@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/vhs` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [2.0.1] - 2026-12-31
+
+### Automated Daily Build
+- Verified components: VHS `2.0.1`, Go Toolchain `1.26.12`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (46 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/vhs@sha256:def0e8a4e49b319aa191258e38473e2534dd5cd0645bf91e6ef2c5b4117322b1` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [2.0.1] - 2026-12-30
 
 ### Automated Daily Build

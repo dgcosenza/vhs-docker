@@ -61,14 +61,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 228.8 MB, arm64: 223.2 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/vhs@sha256:8a6882d4df9ad98571740379e0e496a3360ae92450677120933b4623495fad51` |
-| GHCR mirror | `ghcr.io/dgcosenza/vhs@sha256:8a6882d4df9ad98571740379e0e496a3360ae92450677120933b4623495fad51` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/vhs@sha256:8a6882d4df9ad98571740379e0e496a3360ae92450677120933b4623495fad51` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/vhs@sha256:def0e8a4e49b319aa191258e38473e2534dd5cd0645bf91e6ef2c5b4117322b1` |
+| GHCR mirror | `ghcr.io/dgcosenza/vhs@sha256:def0e8a4e49b319aa191258e38473e2534dd5cd0645bf91e6ef2c5b4117322b1` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/vhs@sha256:def0e8a4e49b319aa191258e38473e2534dd5cd0645bf91e6ef2c5b4117322b1` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (45 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-109089`, `CVE-2026-109090`, `CVE-2026-113351`, `CVE-2026-115490`, `CVE-2026-115506`, `CVE-2026-116375`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373` (+35 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-109089`, `CVE-2026-109090`, `CVE-2026-113351`, `CVE-2026-115490`, `CVE-2026-115506`, `CVE-2026-116375`, `CVE-2026-117610`, `CVE-2026-118370`, `CVE-2026-119373` (+36 more in CI artifacts).
 <!-- versions:end -->
 
 ---
