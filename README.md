@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (DevOps, Git & Tooling):** Declarative terminal recorder (Charmbracelet VHS v2) that turns scripted .tape files into reproducible GIF, MP4, and WebM CLI demos in CI without headless Chrome.
+
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Charmbracelet VHS](https://github.com/charmbracelet/vhs) v2 for writing terminal GIFs, MP4s, and WebMs as code. Built natively from official Go source with `ffmpeg`, `bash`, and curated monospace and color emoji fonts (no headless Chromium or `ttyd` required). Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/vhs`](https://hub.docker.com/r/dgcosenza/vhs)
